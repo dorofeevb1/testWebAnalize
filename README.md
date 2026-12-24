@@ -1,5 +1,7 @@
 # Web Audit
 
+[![CI](https://github.com/dorofeevb1/testWebAnalize/actions/workflows/ci.yml/badge.svg)](https://github.com/dorofeevb1/testWebAnalize/actions/workflows/ci.yml)
+
 Сервис аудита веб-страниц: отправляет URL в очередь, загружает страницу и возвращает список замечаний по HTTP-статусу и базовым SEO-тегам.
 
 - **Backend:** Django 5 + PostgreSQL + Redis (очередь на `rpush`/`blpop`), HTTP-клиент `httpx`
